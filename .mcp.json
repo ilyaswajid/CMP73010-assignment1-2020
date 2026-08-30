@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ato": {
+      "type": "http",
+      "url": "https://api.ato-mcp.com.au/mcp"
+    }
+  }
+}
